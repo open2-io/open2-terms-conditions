@@ -1,12 +1,12 @@
 # Open2 Terms and Conditions
 
-Last updated: September 24, 2026
+Last updated: December 5, 2026
 
 This is what you agree to when you use Open2: the site, the app, events, benefits, Founders and the community. We wrote it to be read. If something is unclear, write to team@open2.io.
 
 ## 1. Who we are and what this covers
 
-Open2 is a Central American startup ecosystem that started in Guatemala as The 502 Project. We run events, operate a network of builders, founders and capital, and secure partner benefits for the community. Open2 is not an investment fund.
+Open2 is a startup ecosystem that connects the humans behind the companies, the computers and the capital. We run events, operate a network of builders, founders and capital, and secure partner benefits for the community. Open2 is not an investment fund.
 
 These terms apply to open2.io and to the app at app.open2.io. They also apply to events published by or on Open2, to benefits, to the Founders membership, to Open2 Capital and to the community channels (the WhatsApp group and our socials).
 
