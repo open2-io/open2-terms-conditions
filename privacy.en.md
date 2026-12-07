@@ -1,6 +1,6 @@
 # Open2 Privacy Policy
 
-Last updated: December 6, 2026
+Last updated: December 7, 2026
 
 This is what we do with your data when you use Open2: the site, the app, events, benefits, Founders and the community. It complements our [Terms and Conditions](https://open2.io/terms), which still apply in full. If something is unclear, write to team@open2.io.
 
@@ -14,7 +14,8 @@ We keep what we need to run Open2:
 - your registrations, tickets, answers to event forms and check-in;
 - your Founders application;
 - your payments (amount and status, never the card);
-- the benefits you claimed.
+- the benefits you claimed;
+- how you use Open2: the screens you open, the buttons you tap and how long you spend on them (see section 5).
 
 ## 2. Signing in with Google or GitHub
 
@@ -31,12 +32,16 @@ To give you access, run events, communicate with you, review applications, preve
 ## 4. Who we share it with
 
 - **Event organizers and sponsors:** when you register for an event, we share with its organizer and sponsors the information strictly necessary for that event, as described in section 8 of the Terms. This may include your name, email, phone, professional profile and your answers to the event's form. We never share payment details.
-- **Technology providers:** we rely on providers that process data on our behalf under confidentiality agreements: sign-in (WorkOS), hosting (Vercel), database (Supabase), email delivery and the payment processor.
+- **Technology providers:** we rely on providers that process data on our behalf under confidentiality agreements: sign-in (WorkOS), hosting (Vercel), database (Supabase), usage analytics (PostHog), email delivery and the payment processor.
 - **When the law requires it.**
 
 ## 5. Cookies
 
-We use cookies only to make Open2 work: keeping you signed in, remembering your language and knowing whether you are signed in so we show you the right button. We measure visits in aggregate without tracking cookies, and we use no advertising cookies.
+We use cookies to make Open2 work: keeping you signed in, remembering your language and knowing whether you are signed in so we show you the right button.
+
+We also use a first-party analytics cookie on open2.io, from PostHog, to understand how Open2 is used and improve it: which screens are opened, which buttons are tapped, how long someone spends on each one and which actions are completed, such as a registration, a check-in or a redeemed benefit. If you are signed in, that activity is tied to your account through an internal identifier. We do not send PostHog your email, phone, name or form answers, and we never record your screen.
+
+We use no advertising cookies and do not share this information with advertisers.
 
 ## 6. How long we keep it
 
